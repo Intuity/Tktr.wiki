@@ -32,5 +32,5 @@ With modproxy enabled, its time to create a new site configuration for Tktr. Wit
     # Configure error logs
     ErrorLog ${APACHE_LOG_DIR}/tktr.error.log
     CustomLog ${APACHE_LOG_DIR}/tktr.custom.log combined
-</VirtualHost
+</VirtualHost>
 ```
